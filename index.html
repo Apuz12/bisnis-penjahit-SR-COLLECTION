@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasa Penjahit Profesional - Elegansi Pakaian Anda</title>
+    <!-- Memuat Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="style.css" />
+
+    <!-- Header & Navigasi -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg/50 backdrop-blur-sm">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo/Nama Penjahit (Menggunakan aksen Amber) -->
+            <a href="#hero" class="text-2xl font-extrabold text-slate-800 hover:text-amber-600 transition duration-150">
+                SR <span class="text-amber-500">COLLECTION</span>
+            </a>
+            <!-- Navigasi Utama (Tersembunyi di Mobile) -->
+            <nav class="hidden md:flex space-x-8 font-medium">
+                <a href="#layanan" class="text-slate-600 hover:text-amber-500 transition duration-150 border-b-2 border-transparent hover:border-amber-500 pb-1">Layanan</a>
+                <a href="#galeri" class="text-slate-600 hover:text-amber-500 transition duration-150 border-b-2 border-transparent hover:border-amber-500 pb-1">Galeri</a>
+                <a href="#tentang" class="text-slate-600 hover:text-amber-500 transition duration-150 border-b-2 border-transparent hover:border-amber-500 pb-1">Tentang Kami</a>
+                <a href="#kontak" class="text-slate-600 hover:text-amber-500 transition duration-150 border-b-2 border-transparent hover:border-amber-500 pb-1">Kontak</a>
+            </nav>
+            <!-- Tombol Hamburger (Mobile) -->
+            <button id="menu-button" class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100 transition duration-150">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-xl">
+            <nav class="flex flex-col space-y-2 p-4 font-medium">
+                <a href="#layanan" class="text-slate-700 hover:bg-amber-50 hover:text-amber-600 transition duration-150 p-3 rounded-lg">Layanan</a>
+                <a href="#galeri" class="text-slate-700 hover:bg-amber-50 hover:text-amber-600 transition duration-150 p-3 rounded-lg">Galeri</a>
+                <a href="#tentang" class="text-slate-700 hover:bg-amber-50 hover:text-amber-600 transition duration-150 p-3 rounded-lg">Tentang Kami</a>
+                <a href="#kontak" class="text-slate-700 hover:bg-amber-50 hover:text-amber-600 transition duration-150 p-3 rounded-lg">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+      <!-- Bagian Utama (Hero Section) - Lebih bersih dan kontras -->
+    <section id="hero" class="relative bg-white py-20 sm:py-32">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center gap-12">
+            <!-- Teks Konten -->
+            <div class="md:w-1/2 text-center md:text-left">
+                <p class="text-lg font-semibold text-amber-600 uppercase tracking-wider mb-2">Jahit Eksklusif</p>
+                <h1 class="text-5xl sm:text-7xl font-bold text-slate-900 leading-none mb-6">
+                    Mewujudkan <span class="text-amber-500">Elegansi</span> Personal Anda.
+                </h1>
+                <p class="text-xl text-slate-600 mb-8 max-w-lg">
+                    Layanan penjahit dengan fokus pada detail presisi, bahan premium, dan kesempurnaan jahitan.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4">
+                    <a href="#kontak" class="btn-accent inline-block text-white font-semibold py-3 px-8 rounded-full shadow-lg transition duration-300">
+                        Pesan Konsultasi
+                    </a>
+                    <a href="#galeri" class="inline-block bg-white text-slate-800 font-semibold py-3 px-8 rounded-full border-2 border-slate-300 hover:bg-slate-100 transition duration-300">
+                        Lihat Portofolio
+                    </a>
+                </div>
+            </div>
+            <!-- Ilustrasi/Gambar (Placeholder) -->
+            <div class="md:w-1/2 mt-10 md:mt-0">
+                <!-- Placeholder Image of a tailor working or high-fashion clothing -->
+                <img src="https://placehold.co/600x400/1e293b/f59e0b?text=SR+COLLECTION" 
+                     onerror="this.onerror=null; this.src='https://placehold.co/600x400/1e293b/f59e0b?text=Elegansi+Modern';" 
+                     alt="Gambar seorang penjahit sedang bekerja dengan kain dan mesin jahit" 
+                     class="w-full h-auto object-cover rounded-xl shadow-2xl shadow-slate-300/50">
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Layanan - Menggunakan ikon SVG untuk kesan modern -->
+    <section id="layanan" class="py-16 sm:py-24 bg-slate-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold text-slate-800 mb-4">Layanan Premium</h2>
+            <p class="text-lg text-slate-500 mb-12 max-w-3xl mx-auto">
+                Dedikasi kami untuk detail menjamin pakaian yang tidak tertandingi dalam gaya dan kenyamanan.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Layanan 1: Jahit Custom -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-amber-500">
+                    <!-- SVG Icon: Scissors / Custom Tailoring -->
+                    <svg class="w-10 h-10 text-amber-500 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 21c4.97 0 9-4.03 9-9S16.97 3 12 3 3 7.03 3 12s4.03 9 9 9z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 13l2 2m-2 0l-2-2"></path>
+                    </svg>
+                    <h3 class="text-xl font-semibold text-slate-800 mb-3">Jahit Pakaian </h3>
+                    <p class="text-slate-600">
+                        Proses pembuatan yang disesuaikan secara penuh, mulai dari pola hingga fitting akhir.
+                    </p>
+                </div>
+
+                <!-- Layanan 2: Alterasi -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-amber-500">
+                    <!-- SVG Icon: Measurement / Alteration -->
+                    <svg class="w-10 h-10 text-amber-500 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h10m0 0l-3 3m3-3l-3-3m-3 13l-3 3m3-3l3 3m-3-3v1"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17l-3-3M10 10l-3-3"></path>
+                    </svg>
+                    <h3 class="text-xl font-semibold text-slate-800 mb-3">Penyesuaian & Alterasi</h3>
+                    <p class="text-slate-600">
+                        Memastikan setiap detail dan ukuran pakaian lama Anda pas sempurna layaknya pakaian baru.
+                    </p>
+                </div>
+
+                <!-- Layanan 3: Konsultasi Desain -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-amber-500">
+                    <!-- SVG Icon: Idea / Design Consultation -->
+                    <svg class="w-10 h-10 text-amber-500 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19c-1.88 0-3.37-1.1-3.37-2.7S7.12 13.6 9 13.6c1.88 0 3.37 1.1 3.37 2.7S10.88 19 9 19z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19c-1.88 0-3.37-1.1-3.37-2.7S13.12 13.6 15 13.6c1.88 0 3.37 1.1 3.37 2.7S16.88 19 15 19z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.5L12 13"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3L12 6.5"></path>
+                    </svg>
+                    <h3 class="text-xl font-semibold text-slate-800 mb-3">Sesi Konsultasi Eksklusif</h3>
+                    <p class="text-slate-600">
+                        Panduan ahli dalam pemilihan model, tekstur kain, dan detail kecil yang membedakan.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Galeri - Tampilan majalah/portofolio -->
+    <section id="galeri" class="py-16 sm:py-24 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold text-slate-800 mb-4">Portofolio & Karya Terbaru</h2>
+            <p class="text-lg text-slate-500 mb-12 max-w-3xl mx-auto">
+                Inilah dedikasi kami: presisi, keanggunan, dan komitmen terhadap kualitas terbaik.
+            </p>
+
+            <div class="gallery-grid">
+                <!-- Item Galeri 1 -->
+                <div class="gallery-item">
+                    <img src="https://placehold.co/300x350/264653/ffffff?text=Setelan+Wool+Italia" alt="Jas Pria Eksklusif" class="gallery-image">
+                    <div class="p-4 bg-white">
+                        <p class="font-medium text-slate-800 border-l-4 border-amber-500 pl-3">Jas Formal: Setelan Wool</p>
+                    </div>
+                </div>
+                <!-- Item Galeri 2 -->
+                <div class="gallery-item">
+                    <img src="https://placehold.co/300x350/e9c46a/264653?text=Gaun+Satin+Pernikahan" alt="Gaun Pesta Mewah" class="gallery-image">
+                    <div class="p-4 bg-white">
+                        <p class="font-medium text-slate-800 border-l-4 border-amber-500 pl-3">Gaun Pesta Malam</p>
+                    </div>
+                </div>
+                <!-- Item Galeri 3 -->
+                <div class="gallery-item">
+                    <img src="https://placehold.co/300x350/a3b18a/264653?text=Kemeja+Linen+Tailored" alt="Seragam Korporat" class="gallery-image">
+                    <div class="p-4 bg-white">
+                        <p class="font-medium text-slate-800 border-l-4 border-amber-500 pl-3">Kemeja Linen & Katun</p>
+                    </div>
+                </div>
+                <!-- Item Galeri 4 -->
+                <div class="gallery-item">
+                    <img src="https://placehold.co/300x350/3a3c48/ffffff?text=Pakaian+Bahan+Sutera" alt="Kemeja Linen" class="gallery-image">
+                    <div class="p-4 bg-white">
+                        <p class="font-medium text-slate-800 border-l-4 border-amber-500 pl-3">Pakaian Wanita Modern</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Tentang Kami -->
+    <section id="tentang" class="py-16 sm:py-24 bg-slate-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center gap-12">
+            <!-- Teks -->
+            <div class="md:w-1/2 text-center md:text-left order-2 md:order-1">
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-800 mb-4">Warisan Ketelitian</h2>
+                <p class="text-slate-600 mb-4 text-lg">
+                    Sejak 2021, kami membangun reputasi atas dasar ketelitian dan pemahaman mendalam tentang kain dan desain. Kami bukan hanya menjahit, kami menciptakan pakaian yang bercerita dan merayakan individualitas Anda. Setiap jahitan adalah warisan dari keahlian turun-temurun.
+                </p>
+                <p class="text-lg text-amber-600 font-semibold italic">
+                    "Sentuhan tangan yang menghargai setiap inci kain."
+                </p>
+            </div>
+            <!-- Gambar -->
+            <div class="md:w-1/2 order-1 md:order-2">
+                <img src="https://placehold.co/500x350/a16207/ffffff?text=Detail+Jahitan+Premium" 
+                     onerror="this.onerror=null; this.src='https://placehold.co/500x350/a16207/ffffff?text=Penjahit+Handal';" 
+                     alt="Foto penjahit berpengalaman" 
+                     class="w-full h-auto object-cover rounded-xl shadow-2xl shadow-amber-300/50">
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Kontak - Menggunakan dark mode yang elegan -->
+    <section id="kontak" class="py-16 sm:py-24 bg-slate-900">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-extrabold text-white mb-4">Mulai Proyek Anda</h2>
+            <p class="text-lg text-slate-300 mb-12 max-w-3xl mx-auto">
+                Mari diskusikan visi Anda. Kami siap membantu mewujudkan pakaian yang benar-benar unik.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-white">
+                <!-- Detail Kontak 1 -->
+                <div class="bg-slate-800 p-6 rounded-xl shadow-2xl border-t-2 border-amber-500">
+                    <div class="text-3xl text-amber-500 mb-3">📞</div>
+                    <h3 class="text-xl font-semibold mb-2">Telepon Langsung</h3>
+                    <p class="text-slate-300 font-mono tracking-wider">+62 838-9006-8242</p>
+                </div>
+
+                <!-- Detail Kontak 2 -->
+                <div class="bg-slate-800 p-6 rounded-xl shadow-2xl border-t-2 border-amber-500">
+                    <div class="text-3xl text-amber-500 mb-3">✉️</div>
+                    <h3 class="text-xl font-semibold mb-2">Email Bisnis</h3>
+                    <p class="text-slate-300">kikiqras@gmail.com</p>
+                </div>
+
+                <!-- Detail Kontak 3 -->
+                <div class="bg-slate-800 p-6 rounded-xl shadow-2xl border-t-2 border-amber-500">
+                    <div class="text-3xl text-amber-500 mb-3">📍</div>
+                    <h3 class="text-xl font-semibold mb-2">Tempat Utama</h3>
+                    <p class="text-slate-300">Jl. Nasional III No.169, Sukamerang, Kec. Kersamanah, Kabupaten Garut, Jawa Barat 44185</p>
+                </div>
+            </div>
+
+            <div class="mt-16">
+                <a href="https://wa.me/628123456789" target="_blank" class="inline-flex items-center bg-green-500 text-white font-bold py-4 px-10 rounded-full shadow-lg shadow-green-500/50 hover:bg-green-600 transition duration-300 text-lg uppercase tracking-wider">
+                    <!-- WhatsApp Icon (SVG for better control) -->
+                    <svg class="w-6 h-6 mr-3" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12c6.627 0 12-5.373 12-12S18.627 0 12 0zm5.122 17.514a.97.97 0 01-.645-.295l-2.47-1.428a.97.97 0 01-.453-.541c-.08-.266-.12-.544-.12-.822s.04-.556.12-.822a.97.97 0 01.453-.541l2.47-1.428a.97.97 0 01.645-.295c.29 0 .58.113.8.33l1.838 1.838a.97.97 0 01.295.645c0 .29-.113.58-.33.8l-1.838 1.838a.97.97 0 01-.8.33zM7.22 6.486c-.19-.19-.44-.295-.712-.295s-.522.105-.712.295l-1.838 1.838a.97.97 0 00-.295.645c0 .272.105.522.295.712l2.47 2.47c.19.19.44.295.712.295s.522-.105.712-.295l1.838-1.838a.97.97 0 00.295-.712c0-.272-.105-.522-.295-.712L8.62 6.883a.97.97 0 00-.712-.295c-.272 0-.522.105-.712.295zM12 3c-4.962 0-9 4.038-9 9s4.038 9 9 9 9-4.038 9-9-4.038-9-9-9z"></path></svg>
+                    Hubungi Kami via WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 text-white py-8">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p>&copy; 2025 JAHIT KUALITAS. All Rights Reserved.</p>
+            <p class="mt-2 text-slate-400">Desain Modern & Kualitas Tradisional.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript untuk interaksi Mobile Menu -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuButton = document.getElementById('menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            // Fungsi untuk mengaktifkan/menonaktifkan menu mobile
+            menuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Menyembunyikan menu setelah mengklik link (untuk navigasi yang lancar)
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', function() {
+                    mobileMenu.classList.add('hidden');
+                    // Tambahkan penundaan singkat untuk memastikan menu tertutup sebelum scroll
+                    setTimeout(() => {
+                        document.querySelector(this.getAttribute('href')).scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }, 100);
+                });
+            });
+
+            // Implementasi scroll halus (smooth scroll) untuk navigasi desktop
+            document.querySelectorAll('nav.hidden a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

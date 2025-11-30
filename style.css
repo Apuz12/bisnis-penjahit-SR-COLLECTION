@@ -1,0 +1,43 @@
+ /* Menggunakan font Inter dan warna dasar yang lebih gelap */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+            color: #1e293b; /* slate-800 */
+        }
+        /* Custom styling untuk efek hover tombol accent (Amber) */
+        .btn-accent {
+            background-color: #f59e0b; /* amber-500 */
+            transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+        }
+        .btn-accent:hover {
+            background-color: #d97706; /* amber-600 */
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(245, 158, 11, 0.4); /* Custom amber shadow */
+        }
+        /* Style untuk bagian Galeri agar gambar terlihat lebih baik */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .gallery-item {
+            overflow: hidden;
+            border-radius: 0.75rem; /* rounded-xl */
+            box-shadow: 0 5px 15px -3px rgba(0, 0, 0, 0.05); /* Soft shadow */
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .gallery-item:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.1);
+        }
+        .gallery-image {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            /* Filter untuk tampilan yang lebih berkelas */
+            filter: grayscale(20%);
+            transition: filter 0.5s;
+        }
+        .gallery-item:hover .gallery-image {
+            filter: grayscale(0%);
+        }
